@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pasindu Amantha — CV</title>
+  <style>
+    :root {
+      --ink: #1a1d23;
+      --muted: #5b6470;
+      --accent: #0f766e;
+      --accent-light: #e6f3f1;
+      --line: #e2e6ea;
+      --bg: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #f1f3f5;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 850px;
+      margin: 24px auto;
+      background: var(--bg);
+      box-shadow: 0 2px 24px rgba(0,0,0,0.08);
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+      color: #fff;
+      padding: 38px 44px 30px;
+    }
+    header h1 {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    header .role {
+      font-size: 16px;
+      font-weight: 500;
+      color: #c8ece7;
+      margin-top: 4px;
+    }
+    .contact {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      font-size: 13px;
+      color: #e8f5f3;
+    }
+    .contact span { white-space: nowrap; }
+
+    /* Body layout */
+    .body {
+      display: grid;
+      grid-template-columns: 1fr 1.9fr;
+      gap: 0;
+    }
+    .sidebar {
+      background: #f8fafa;
+      padding: 28px 24px;
+      border-right: 1px solid var(--line);
+    }
+    .main { padding: 28px 28px 28px 30px; }
+
+    h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent-light);
+      padding-bottom: 5px;
+      margin-bottom: 12px;
+    }
+    .main h2 { margin-top: 0; }
+    section + section { margin-top: 22px; }
+
+    .summary { font-size: 13.5px; color: #2d333b; }
+
+    /* Skills */
+    .skill-group { margin-bottom: 14px; }
+    .skill-group h3 {
+      font-size: 12.5px;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 11.5px;
+      padding: 3px 9px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    .side-item { margin-bottom: 14px; font-size: 13px; }
+    .side-item strong { display: block; color: var(--ink); }
+    .side-item span { color: var(--muted); font-size: 12px; }
+
+    /* Entries */
+    .entry { margin-bottom: 16px; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+    }
+    .entry-title { font-size: 14.5px; font-weight: 600; color: var(--ink); }
+    .entry-meta { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .entry-sub { font-size: 12.5px; color: var(--accent); font-weight: 500; margin-bottom: 4px; }
+    .entry ul { margin: 4px 0 0 16px; }
+    .entry li { font-size: 13px; color: #2d333b; margin-bottom: 3px; }
+
+    .proj-links { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .proj-links a { color: var(--accent); text-decoration: none; }
+
+    /* Print */
+    @media print {
+      body { background: #fff; }
+      .page { box-shadow: none; margin: 0; max-width: 100%; }
+      header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .sidebar, .tag { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      @page { margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Pasindu Amantha</h1>
+      <div class="role">Web Developer &middot; Cloud &amp; Cybersecurity Enthusiast</div>
+      <div class="contact">
+        <span>&#9993; [your-email@example.com]</span>
+        <span>&#9742; [+94 7X XXX XXXX]</span>
+        <span>&#128205; [City, Sri Lanka]</span>
+        <span>&#128279; github.com/pasindu-cyber-cloud</span>
+        <span>&#128188; [linkedin.com/in/your-handle]</span>
+      </div>
+    </header>
+
+    <div class="body">
+      <aside class="sidebar">
+        <section>
+          <h2>Skills</h2>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">React</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; Tools</h3>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud &amp; Security</h3>
+            <div class="tags">
+              <span class="tag">Linux</span>
+              <span class="tag">Networking</span>
+              <span class="tag">Cloud Basics</span>
+              <span class="tag">Security Fundamentals</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Deployment</h3>
+            <div class="tags">
+              <span class="tag">Vercel</span>
+              <span class="tag">Netlify</span>
+              <span class="tag">GitHub Pages</span>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="side-item">
+            <strong>[Degree / Program Name]</strong>
+            <span>[Institution] &middot; [Year–Year]</span>
+          </div>
+          <div class="side-item">
+            <strong>[Diploma / Course]</strong>
+            <span>[Institution] &middot; [Year]</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Certifications</h2>
+          <div class="side-item">
+            <strong>[Cert name, e.g. Cisco Networking]</strong>
+            <span>[In progress / Year]</span>
+          </div>
+          <div class="side-item">
+            <strong>[Security / Cloud course]</strong>
+            <span>[In progress / Year]</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Languages</h2>
+          <div class="side-item">
+            <strong>English</strong><span>Professional working</span>
+          </div>
+          <div class="side-item">
+            <strong>Sinhala</strong><span>Native</span>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <section>
+          <h2>Profile</h2>
+          <p class="summary">
+            Motivated web developer who builds clean, fast, and fully responsive
+            websites using modern front-end technologies. Comfortable taking a
+            project from requirements to a deployed live site, with a growing
+            foundation in cloud and cybersecurity. Focused on clear communication,
+            reliable delivery, and writing maintainable code. Available for
+            freelance projects including landing pages, business websites, and
+            small web applications.
+          </p>
+        </section>
+
+        <section>
+          <h2>Projects</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">Responsive Business Website</span>
+              <span class="entry-meta">2025</span>
+            </div>
+            <div class="entry-sub">HTML &middot; CSS &middot; JavaScript</div>
+            <ul>
+              <li>Designed and built a modern, mobile-first website with clean layout and smooth navigation.</li>
+              <li>Optimized for fast load times and cross-device compatibility.</li>
+            </ul>
+            <div class="proj-links">Live: [your-demo-link] &middot; Code: [github-repo-link]</div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">SaaS / Startup Landing Page</span>
+              <span class="entry-meta">2025</span>
+            </div>
+            <div class="entry-sub">HTML &middot; CSS &middot; JavaScript</div>
+            <ul>
+              <li>Created a conversion-focused landing page with hero, features, pricing, and contact sections.</li>
+              <li>Implemented interactive elements and a working contact form layout.</li>
+            </ul>
+            <div class="proj-links">Live: [your-demo-link] &middot; Code: [github-repo-link]</div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">Personal Portfolio Web App</span>
+              <span class="entry-meta">2025</span>
+            </div>
+            <div class="entry-sub">React &middot; CSS</div>
+            <ul>
+              <li>Built a component-based portfolio to showcase projects and skills.</li>
+              <li>Deployed to a live URL with continuous deployment from GitHub.</li>
+            </ul>
+            <div class="proj-links">Live: [your-demo-link] &middot; Code: [github-repo-link]</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Services</h2>
+          <ul class="entry" style="margin:0;">
+            <li>Responsive website design &amp; development</li>
+            <li>Landing pages for businesses and products</li>
+            <li>Website bug fixes, edits, and performance improvements</li>
+            <li>Deployment and hosting setup (Vercel / Netlify / GitHub Pages)</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Strengths</h2>
+          <ul class="entry" style="margin:0;">
+            <li>Clear, responsive communication and on-time delivery</li>
+            <li>Fast learner with a solid networking &amp; security foundation</li>
+            <li>Detail-oriented, with focus on clean and maintainable code</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
